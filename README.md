@@ -56,6 +56,9 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (mcm1957) update of @iobroker/testing and @iobroker/legacy-testing required.
+
 ### 5.24.4 (2026-11-27)
 * (mcm1957) Retry workflow run data fetch on transient HTTP 502/503/504 errors to avoid false W3039 warnings
 * (mcm1957) Fix false download failures for large repos: fall back to raw.githubusercontent.com when jsdelivr returns HTTP 403 "Package size exceeded" instead of retrying 3 times with 30s delays
