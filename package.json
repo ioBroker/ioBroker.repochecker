@@ -6,7 +6,7 @@
     "axios": "^1.21.1",
     "compare-versions": "^6.1.1",
     "dotenv": "^18.0.10",
-    "image-size": "^1.2.0",
+    "image-size": "^2.2.0",
     "js-yaml": "^5.5.0",
     "json5": "^2.2.3",
     "minimatch": "^11.0.9",
