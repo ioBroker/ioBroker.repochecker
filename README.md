@@ -57,6 +57,7 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+* (typhosj) Fix W5042 false positive: adapters with `common.onlyWWW` may list the packages of their bundled browser code in devDependencies
 * (typhosj) Fix W5042 false positive: imports with a URL scheme such as Vite's `virtual:` modules are no longer reported as missing packages
 * (mcm1957) update of @iobroker/testing and @iobroker/legacy-testing required.
 
