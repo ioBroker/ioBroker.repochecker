@@ -58,6 +58,7 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 -->
 ### **WORK IN PROGRESS**
 * (mcm1957) update of @iobroker/testing and @iobroker/legacy-testing required.
+* (typhosj) Deprecated state roles (e.g. `indicator.reachable`, `switch.boost`, `action.*`) are now reported with their replacement: in source code [W5067], in io-package.json instanceObjects [W1146] and in object dumps [W1002]. New adapters get an error for W5067 and W1146.
 
 ### 5.24.4 (2026-11-27)
 * (mcm1957) Retry workflow run data fetch on transient HTTP 502/503/504 errors to avoid false W3039 warnings
