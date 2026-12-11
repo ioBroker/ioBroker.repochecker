@@ -58,6 +58,7 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 -->
 ### **WORK IN PROGRESS**
 * (mcm1957) update of @iobroker/testing and @iobroker/legacy-testing required.
+* (typhosj) State roles are synchronized with the current documentation: the new camera roles (e.g. `switch.camera.privacy`, `level.camera.pan`, `sensor.motion.zone`, `button.press.doorbell`) and the TV roles `media.key` and `media.app` are no longer reported as unknown roles.
 
 ### 5.24.4 (2026-11-27)
 * (mcm1957) Retry workflow run data fetch on transient HTTP 502/503/504 errors to avoid false W3039 warnings
