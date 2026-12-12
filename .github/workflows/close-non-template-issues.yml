@@ -1,0 +1,42 @@
+name: Close issues not created via template
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  check:
+    if: github.event.issue.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const issue_number = context.payload.issue.number;
+            const username = context.payload.issue.user.login;
+
+            // Maintainers may create issues any way they like
+            const { data: access } = await github.rest.repos.getCollaboratorPermissionLevel({ owner, repo, username });
+            if (['admin', 'write'].includes(access.permission)) return;
+
+            // Every issue form sets TRIAGE; external users cannot set it through the API
+            const { data: issue } = await github.rest.issues.get({ owner, repo, issue_number });
+            if (issue.labels.some(label => label.name === 'TRIAGE')) return;
+
+            await github.rest.issues.createComment({
+              owner, repo, issue_number,
+              body: `@${username} This issue was not created with one of the issue forms, so it is closed automatically. ` +
+                    `Please create a new one here: https://github.com/${owner}/${repo}/issues/new/choose`
+            });
+            await github.rest.issues.addLabels({
+              owner, repo, issue_number,
+              labels: ['invalid']
+            });
+            await github.rest.issues.update({
+              owner, repo, issue_number,
+              state: 'closed', state_reason: 'not_planned'
+            });
