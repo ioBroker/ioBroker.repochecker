@@ -57,8 +57,7 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
-* (mcm1957) Issues from external users which were not created using an issue form are now labeled `invalid` and closed automatically.
-* (mcm1957) update of @iobroker/testing and @iobroker/legacy-testing required.
+* (mcm1957) Remove macos from list of required os systems
 
 ### 5.24.4 (2026-11-27)
 * (mcm1957) Retry workflow run data fetch on transient HTTP 502/503/504 errors to avoid false W3039 warnings
