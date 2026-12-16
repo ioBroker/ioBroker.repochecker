@@ -56,7 +56,7 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 5.24.5 (2026-12-16)
 * (mcm1957) Remove macos from list of required os systems
 
 ### 5.24.4 (2026-11-27)
@@ -78,11 +78,6 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 * (mcm1957) Fix S4050 false positive: copyright check in README.md now only applies to lines within the Changelog section (see: #1194)
 * (mcm1957) Fix W5042 false positive: TypeScript declaration files (*.d.ts) are no longer scanned for runtime dependencies (see: #1151)
 * (mcm1957) Make E1068 "common.keywords" must not contain ... an error
-
-### 5.24.0 (2026-11-09)
-* (@copilot) jsDelivr file downloads retry transient errors and HTML responses received for JSON files. see: #1201
-* (@mcm1957) Wildcard support added for source directory exclusions; all `src-*` entries replaced by a single `src-*` pattern (fixes false positive E9507 for directories like `src-web`). see: #1209
-* (@copilot) Workflow runs still in progress are now awaited (max. 10 minutes) before logs are analyzed; "could not retrieve log" messages mention if the workflow is still in progress. see: #1214
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

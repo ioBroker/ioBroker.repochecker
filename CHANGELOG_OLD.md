@@ -1,7 +1,12 @@
 # Older changes
+## 5.24.0 (2026-11-09)
+* (@copilot) jsDelivr file downloads retry transient errors and HTML responses received for JSON files. see: #1201
+* (@mcm1957) Wildcard support added for source directory exclusions; all `src-*` entries replaced by a single `src-*` pattern (fixes false positive E9507 for directories like `src-web`). see: #1209
+* (@copilot) Workflow runs still in progress are now awaited (max. 10 minutes) before logs are analyzed; "could not retrieve log" messages mention if the workflow is still in progress. see: #1214
+
+
 ## 5.23.2 (2026-10-17)
 * (@mcm1957) src-shared directory added to src list.
-
 
 ## 5.23.1 (2026-10-16)
 * (@mcm1957) More pecial handling of some core adapters added.
