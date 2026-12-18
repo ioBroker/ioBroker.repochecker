@@ -56,6 +56,9 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (GermanBluefox) [E2007] Pre-release version tagged as "latest" at npm is now reported as error (#1263)
+
 ### 5.24.5 (2026-12-16)
 * (mcm1957) Remove macos from list of required os systems
 
