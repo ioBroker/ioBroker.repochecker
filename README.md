@@ -55,6 +55,7 @@ GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 <!--
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
+* (mcm57) Sync state role definitions with latest ioBroker documentation (2026-12-05), adding Matter camera roles, media.key, media.app, switch.mode.art and fixing indicator.maintenance.waste constraints
 -->
 ### 5.24.5 (2026-12-16)
 * (mcm1957) Remove macos from list of required os systems
